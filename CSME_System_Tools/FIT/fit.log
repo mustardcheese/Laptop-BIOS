@@ -1,0 +1,23 @@
+
+===============================================================================
+Intel (R) Flash Image Tool. Version: 12.0.85.1919
+Copyright (c) 2013 - 2021, Intel Corporation. All rights reserved.
+7/15/2025 - 1:06:26 am
+===============================================================================
+
+Using vsccommn.bin with timestamp 01:58:21 06/20/2021 GMT
+
+Command Line: Z:\home\elliot\Laptop_BIOS\CSME_System_Tools\FIT\fit.exe 
+
+Log file written to fit.log
+
+Loading Z:\home\elliot\Laptop_BIOS\ME_REGION(.68.1606).bin
+
+Loading Z:\home\elliot\Laptop_BIOS\2653\FD_UNLOCKED_VERIFIED_DUMP.bin
+
+Decomposed SKU Value: "Intel(R) Cannonlake LP Series Chipset - CNP-LP No Emulation".
+
+FIT version used to build the image: 12.0.32.1420 
+
+Writing map file Z:\home\elliot\Laptop_BIOS\CSME_System_Tools\FIT\FD_UNLOCKED_VERIFIED_DUMP\FD_UNLOCKED_VERIFIED_DUMP.map
+
